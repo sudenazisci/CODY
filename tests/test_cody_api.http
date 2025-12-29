@@ -1,0 +1,7 @@
+### Cody Proje Test
+POST http://127.0.0.1:8000/cody/generate-project
+Content-Type: application/json
+
+{
+  "message": "Sporcular için Flutter ve Firebase ile bir sağlık uygulaması proje ilanı hazırlayalım."
+}

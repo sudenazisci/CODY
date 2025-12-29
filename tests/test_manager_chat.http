@@ -1,0 +1,7 @@
+### Proje Yöneticisi Chatbot Testi
+POST http://127.0.0.1:8000/cody/manager-chat
+Content-Type: application/json
+
+{
+  "message": "Sosyal medyada içerik üreten küçük işletmeler için yenilikçi bir proje fikri önerir misin? Flutter kullanmak istiyorum, backend için de FastAPI düşünüyorum."
+}
